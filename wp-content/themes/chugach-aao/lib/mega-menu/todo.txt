@@ -1,0 +1,4 @@
+To Do:
+
+- refactor megamenu-walker-nav-menu to use filters from old Class instead of new Class
+- mega menu custom fields fallback if ACF not used
